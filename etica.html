@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="isabelly iris" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="etica.css">
+  <script src="home.js" defer></script>
+  <link rel="icon" type="img/icon.jpeg" href="img/icon.jpeg">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=menu" />
+  <title>Ética</title>
+</head>
+
+<body>
+  <div class="foto">
+
+    <!-- aqui eu arrumei a ordem do html, coloquei primeiro o container, depois a nav, depois o texto e o negocio de libras-->
+    <!--área de navegação do site-->
+    <nav class="navegacao">
+      <div id="idmenu" class="modal">
+        <div class="conteudo_menu">
+          <h2 style="margin: 0;">Mais sobre nós!</h2>
+          <ol style="text-align: center; padding: 0;">
+            <li class="color liModal"><a href="midia.html" class="letramenu" target="_blank">Contato</a></li>
+            <li class="color liModal"><a href="homeboa.html" class="letramenu" target="_blank">Localização</a></li>
+            <li class="color liModal"><a href="etica.html" class="letramenu" target="_blank">Voluntário</a></li>
+          </ol>
+        </div>
+      </div>
+
+      <ul>
+        <div class="modalmenu">
+          <span class="material-symbols-outlined" style="cursor: pointer;" onclick="abrirMenu()">menu</span>
+        </div>
+        <li class="color"><a href="homeboa.html" target="_blank">Home</a></li>
+        <li class="color"><a href="midia.html" target="_blank">Mídia</a></li>
+        <div class="dropdown">
+          <div class="hp">Histórias da Praia</div> <!--"hp" é "historia da praia"-->
+          <div class="conteudo">
+            <ol>
+            <li class="color"><a href="homeboa.html">História</a></li>
+            <li class="color"><a href="lenda.html" class="color">Lenda</a></li>
+            <li class="color"><a href="ingles.html" class="color">English</a></li>
+            </ol>
+          </div>
+        </div>
+      </ul>
+
+      <!--modal-->
+      <div class="imgperfil">
+        <img src="img/icon.jpeg" alt="Perfil" width="90vw" style="cursor: pointer;" onclick="abrirModal()">
+    
+      </div>
+      <div id="modalLogin" class="modal">
+        <div class="modal-content">
+          <img src="img-login.svg" alt="">
+          <!--Depois de abrir o modal-->
+          <form>
+            <label for="usuario">Nome</label>
+            <input type="text" id="usuario">
+
+            <label for="senha">Contato</label> 
+            <input type="text" id="Contato">
+
+            <button type="submit">Enviar</button>
+          </form>
+        </div>
+      </div>
+      <!--Fim do modal-->
+    </nav>
+    <!--Fim da area de navegação-->
+
+    <!--Texto que está na imagem-->
+    <div id="container">
+      <div class="texto">
+        <h1 class="texto1">O Nosso Código de Ética.</h1>
+        <h2 class="texto2">Moral, Visão e Valores.</h2>
+      </div>
+    </div>
+
+    <style>
+      /* Esconde o texto inicialmente */
+  
+      
+      
+  </style>
+    <!--<h2 class="texto7"><section id="historia">O Nosso Codigo de Etica</section></h2>
+    <p class="texto8">Moral, Valores e Visão.</p>
+    <div class="segundafoto">
+    -->
+
+    </div>
+    <div>
+      <p class="texto6">Preservar a memória histórica e cultural de monumentos e patrimônios, fornecendo serviços de registro e documentação detalhada para garantir a proteção e valorização desses bens. Através de tecnologia de ponta e expertise em patrimônio, buscamos facilitar o acesso à informação e apoiar iniciativas de conservação e educação sobre a importância de nosso legado cultural.Ser referência nacional e internacional no registro e preservação de monumentos e bens culturais, contribuindo para a proteção da herança histórica global. Queremos ser reconhecidos pela excelência nos serviços prestados, 
+       pela inovação nos processos de registro e pela contribuição significativa para a preservação da história e identidade das comunidades ao redor do mundo.Comprometemo-nos a proteger e valorizar o patrimônio histórico e cultural, garantindo que as futuras gerações tenham acesso à riqueza do passado.
+       Priorizamos a exatidão e a qualidade em todos os nossos registros, utilizando tecnologia avançada para assegurar que cada detalhe dos monumentos seja devidamente documentado.
+       Estamos sempre em busca de novas soluções tecnológicas e metodológicas que melhorem a eficácia e a acessibilidade dos nossos serviços de registro.
+       Atuamos com o compromisso de impactar positivamente as comunidades, promovendo o respeito pela cultura local e contribuindo para a conscientização sobre a importância da preservação do patrimônio.
+       Atuamos com integridade, respeito e transparência, mantendo um compromisso sólido com os princípios de responsabilidade e justiça em todas as nossas ações.
+       Acreditamos que a educação é fundamental para sensibilizar as pessoas sobre a importância da preservação do patrimônio e a história dos monumentos.
+       A privacidade e a segurança das informações pessoais são de extrema importância para nós. Nossa política de privacidade tem como objetivo esclarecer como coletamos, utilizamos, protegemos e compartilhamos os dados pessoais de nossos usuários, além de orientar sobre os direitos que os titulares dessas informações possuem. Nós não
+      vendemos, alugamos ou compartilhamos seus dados pessoais com terceiros sem o seu consentimento, exceto quando necessário para cumprir com obrigações legais ou proteger nossos direitos. Podemos compartilhar seus dados com prestadores de serviços de confiança que atuam em nosso nome para enviar comunicações ou realizar outras atividades relacionadas aos nossos serviços. Adotamos medidas técnicas e administrativas adequadas para proteger os dados pessoais contra acessos não autorizados, alterações, divulgação ou destruição.
+      </p>
+      <h2 class="texto10">Se solidariezou com a causa? Clique na nossa logo na área de navegação, preencha o cadastro e seu perfil será enviado à Secretaria do Meio Ambiente ou ao um orgão não-governamental.</h2>
+    </div>
+
+    
+    <!--Rodapé do site-->
+    <footer>
+      <p>&copy; 2024 ETEC - Todos os direitos reservados.</p>
+    </footer>
+
+    <div vw class="enabled"> <!--Libras-->
+      <div vw-access-button class="active"></div>
+      <div vw-plugin-wrapper>
+        <div class="vw-plugin-top-wrapper"></div>
+      </div>
+    </div>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>
+      new window.VLibras.Widget('https://vlibras.gov.br/app');
+    </script><!--Fim de libras-->
+  </div>
+
+  
+</body>
+
+</html>

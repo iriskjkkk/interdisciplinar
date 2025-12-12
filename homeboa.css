@@ -1,0 +1,417 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+/*Area de navegação do site*/
+.navegacao {
+    background-color: #ccad82c5;
+    /* deixa a nav transparente */
+    position: fixed;
+    z-index: 3000;
+    height: 5.4vw;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+ul {
+    display: flex;
+    align-items: center;
+}
+
+/*Menu*/
+.material-symbols-outlined {
+    color: #002D80;
+    display: flex;
+    margin: 0.5vw;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+}
+    /* Modal menu */ 
+    .menu {
+    display: none;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); 
+    align-items: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.conteudo_menu {
+    background-color: #fcdCB0;
+    opacity: 90%;
+    padding: 2.5vw 3vw 1vw 3vw;
+    border-radius: 2vw;
+    width: 20%;
+    margin: 0 auto;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+    color: #002d80;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: normal;
+    text-decoration: none;
+    font-size: 1.5vw;
+    animation: abrirModal 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+}
+.letramenu{
+    flex-direction: column;
+    align-items: center;
+    margin: 0 auto;
+    text-align: center;
+    padding: 10%;
+}
+
+/*Fim da animação do modal*/
+
+/*Fim do menu*/
+
+.navegacao ul {
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    gap: 8vw;
+}
+
+.navegacao li {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: normal;
+    text-decoration: none;
+    font-size: 1.5vw;
+}
+
+/*Cria linha embaixo do texto*/
+.color a {
+    display: inline-block;
+    padding-bottom: 0.25rem;
+    position: relative;
+}
+
+.color a::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    background-color: #002d80;
+    transition: 0.25s ease-out;
+    height: 0.05vw
+}
+
+.liModal {
+    width: 15vw;
+    list-style-type: none;
+}
+
+.color a:hover::before {
+    width: 100%;
+}
+
+.color a {
+    color: #002d80;
+    text-decoration: none;
+}
+/*fim da linha*/
+
+/*Inicio do dropdown*/
+.dropdown {
+    position: relative;
+    display: inline-block;
+    padding-bottom: 0,25rem;
+}
+
+.hp {
+    color: #002d80;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: normal;
+    text-decoration: none;
+    font-size: 1.5vw;
+    margin: 0.100vw 0 0.2vw 0;
+    cursor: pointer;
+    position: relative;
+    top: 19%;
+    width: 15vw;
+}
+
+.conteudo {
+    display: none;
+    position: absolute;
+    top: 75%;
+    background-color: rgba(252, 220, 176, 0.7);
+    border-radius: 5%;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+}
+
+.conteudo a {
+    color: #002d80;
+    padding: 12px 16px;
+    margin: 0 auto;
+    text-decoration: none;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    display: inline-block;
+    margin-right: 32%;
+}
+    
+
+.dropdown:hover .conteudo {
+    display: block;
+}
+/*Fim do dropdown*/
+
+
+.fundo {
+    max-width: 100%;
+    height: auto;
+}
+
+.foto img {
+    position: absolute;
+}
+
+#container {
+    /* tava em porcentagem e isso tava deixando noggers eu acho ai eu tirei e coloquei em rem pq eu gosto de usar rem pra padding font etc, so nao costumo usar pra width  */
+    padding-top: 10rem;
+    padding-left: 6rem;
+}
+
+.texto {
+    /* acho que tinha algum center aqui e eu tirei ai tava ficando feio e ruim e nao tava funcionando a scoisas ai eu arranquei   */
+    color: white;
+    text-shadow: 2px 2px 5px rgb(0, 0, 0);
+    position: absolute;
+    width: 50%;
+}
+
+.texto1 {
+    /* aqui eu arrumei o h1 pq tava com margin por algum motivo e coloquei uma fonte melhor se quiserem pode mudar  */
+    font-size: 3.5em;
+    margin: 0;
+    font-weight: 400;
+    font-style: normal;
+    font-family: "Bebas Neue", sans-serif;
+}
+
+.texto2 {
+    /* aqui eu arrumei o h2 pq tava com margin por algum motivo e coloquei uma fonte melhor se quiserem pode mudar  */
+    font-size: 1.5em;
+    margin: 0;
+
+}
+
+/* Modal */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.5);
+    align-items: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.modal-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #fcdCB0;
+    padding: 2em;
+    border-radius: 10px;
+    margin: auto;
+    width: 400px;
+    text-align: center;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    animation: abrirModal 0.3s ease;
+}
+
+/* Animação do modal */
+@keyframes abrirModal {
+    from {transform: scale(0.7);}
+    to {transform: scale(1);}
+}
+
+.fechar {
+    color: #aaa;
+    float: right;
+    font-size: 1.5em;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.fechar img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content input {
+    width: 90%;
+    padding: 0.5vw;
+    margin-top: 10px;
+    border: 1px solid #ccc;
+    border-radius: 0.5vw;
+}
+
+.modal-content button {
+    width: 50%;
+    padding: 0.7vw;
+    margin: 20px auto 0;
+    background-color: #57A7B3;
+    color: white;
+    border: none;
+    border-radius: 0.5vw;
+    cursor: pointer;
+    font-size: 1em;
+    display: block;
+    transition: background-color 0.3s;
+}
+
+.modal-content button:hover {
+    background-color: #002D80;
+}
+/*Fim da animação do modal e fim do modal*/
+
+
+/*Fim da area de navegação*/
+
+body {
+    margin: 0;
+    background-color: #fcdCB0;
+}
+
+#imgFundo {
+    width: 100%;
+    height: 45vw;
+}
+
+#textoImg {
+    position: relative;
+    top: -30vw;
+    left: 7vw;
+    width: 40vw;
+}
+
+#textoImg h1 {
+    font-size: 3.5vw;
+    margin: 0;
+    color: #ffffff;
+}
+
+#textoImg h4 {
+    font-size: 1.5vw;
+    margin: 0;
+    margin-top: 1vw;
+    color: #ffffff;
+}
+
+.ttl {
+    width: 100%;
+    text-align: center;
+}
+
+.ttl h1 {
+    margin-top: -4vw;
+    font-size: 3.5vw;
+}
+
+.imgTexto {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    gap: 8vw;
+}
+
+.imgTexto p {
+    width: 32vw;
+    font-size: 1.4vw;
+    text-align: end;
+}
+
+.imgTexto img {
+    width: 30vw;
+    height: 28vw;
+}
+
+.textos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.textos p {
+    width: 80vw;
+    font-size: 1.5vw;
+    text-align: center;
+}
+
+footer {
+    width: 100%;
+    background-color: #CEAF83;
+    padding: 0.01vw;
+    text-align: center;
+}
+
+footer h1 {
+    font-size: 1.5vw;
+}
+
+@media screen and (max-width: 500px) {
+
+    #textoImg h1 {
+        font-size: 5vw;
+    }
+
+    #textoImg h4 {
+        font-size: 3.5vw;
+        width: 65vw;
+    }
+
+    .textos p {
+        font-size: 4vw;
+    }
+
+    .ttl h1 {
+        font-size: 6vw;
+    }
+
+    .imgTexto {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .imgTexto img {
+        width: 65vw;
+        height: 55vw;
+        margin: -8vw;
+    }
+
+    .imgTexto p {
+        font-size: 4vw;
+        width: 80vw;
+        text-align: center;
+    }
+
+    #mapa {
+        width: 10vw;
+    }
+
+    footer h1 {
+        font-size: 4vw;
+    }
+}

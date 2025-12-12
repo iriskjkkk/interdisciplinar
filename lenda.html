@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="isabelly iris" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="lenda.css">
+  <script src="home.js" defer></script>
+  <link rel="icon" type="img/icon.jpeg" href="img/icon.jpeg">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=menu" />
+  <title>Lenda</title>
+</head>
+
+<body>
+
+    <!-- aqui eu arrumei a ordem do html, coloquei primeiro o container, depois a nav, depois o texto e o negocio de libras-->
+    <!--área de navegação do site-->
+    <div class="conteudosite">
+    <nav class="navegacao">
+      <div id="idmenu" class="modal">
+        <div class="conteudo_menu">
+          <h2 style="margin: 0;">Mais sobre nós!</h2>
+          <ol style="text-align: center; padding: 0;">
+            <li class="color liModal"><a href="midia.html" class="letramenu" target="_blank">Contato</a></li>
+            <li class="color liModal"><a href="homeboa.html" class="letramenu" target="_blank">Localização</a></li>
+            <li class="color liModal"><a href="etica.html" class="letramenu" target="_blank">Voluntário</a></li>
+          </ol>
+        </div>
+      </div>
+
+      <ul>
+        <div class="modalmenu">
+          <span class="material-symbols-outlined" style="cursor: pointer;" onclick="abrirMenu()">menu</span>
+        </div>
+        <li class="color"><a href="etica.html" target="_blank">Ética</a></li>
+        <li class="color"><a href="midia.html" target="_blank">Mídia</a></li>
+        <div class="dropdown">
+          <div class="hp">Histórias da Praia</div> <!--"hp" é "historia da praia"-->
+          <div class="conteudo">
+            <ol>
+            <li class="color"><a href="homeboa.html" class="color">Home</a></li>
+            <li class="color"><a href="ingles.html" class="color">English</a></li>
+            </ol>
+          </div>
+        </div>
+      </ul>
+
+      <!--modal-->
+      <div class="imgperfil">
+        <img src="img/icon.jpeg" alt="Perfil" width="95vw" style="cursor: pointer;" onclick="abrirModal()">
+      </div>
+      <div id="modalLogin" class="modal">
+        <div class="modal-content">
+          <img src="img/img-login.svg" alt="">
+          <!--Depois de abrir o modal-->
+          <form>
+            <label for="usuario">Nome</label>
+            <input type="text" id="usuario">
+
+            <label for="senha">Contato</label> 
+            <input type="text" id="Contato">
+
+            <button type="submit">Enviar</button>
+          </form>
+        </div>
+      </div>
+      <!--Fim do modal-->
+    </nav>
+    <!--Fim da area de navegação-->
+
+    <!--Texto que está na imagem-->
+    <div id="container">
+      <div class="texto">
+        <h1 class="texto1">Lenda da Praia</h1>
+        <h2 class="texto2">A Praia do Itararé contém algumas lendas em sua existência. <br> Conheça um pouco sobre elas abaixo!</h2>
+      </div>
+    </div>
+  
+    <!--Fim do texto-->
+    </div>
+
+    <h2 class="texto3"><section id="historia">Pedra da Feiticeira</section></h2>
+    
+    <div class="pedrafeiticera"></div>
+
+    <div>
+      
+      <p class="texto4">Quem costuma caminhar à beira-mar na Praia do Itararé, em São Vicente, certamente já cruzou com a Pedra da Feiticeira no caminho. Dependendo da maré, ela se revela de formas diferentes: completamente submersa durante as marés altas ou emergindo sobre a areia nas marés baixas, compondo a paisagem característica da cidade.<br>
+        <br>
+        Há alguns anos, a pedra ganhou uma escultura de fibra de vidro de 3,5 metros, representando a figura de uma feiticeira, personagem que faz parte do imaginário dos vicentinos desde o século XVI. A escultura foi instalada em referência à famosa lenda da Pedra da Feiticeira. Você provavelmente já ouviu falar dessa história, mas conhece todos os detalhes?<br>
+        <br>
+        A lenda conta que, em tempos antigos, quando a praia era deserta e a vista para o mar era obscurecida pela vegetação, uma mulher misteriosa vagava pela região. Ela andava mal vestida, falava sozinha e, nas noites quentes, dormia sobre a pedra, que passou a ser conhecida como a "cama da velha". Embora não fosse idosa, seus trajes desordenados e a pele queimada pelo sol faziam-na parecer uma bruxa envelhecida.<br>
+        <br>
+        O nome da mulher era desconhecido, mas sua imagem ficou registrada no imaginário local como a "bruxa da pedra da praia". Ela não era agressiva e não incomodava ninguém, mas costumava dançar, cantar e acenar para os navios que passavam na barra. Nos raros momentos em que se comunicava com os habitantes da região, contava sobre seu amor por um marinheiro português que, quando jovem, visitou a Ilha de São Vicente. Com ele, ela teve um breve romance e engravidou.<br>
+        <br>
+        O marinheiro partiu para Portugal prometendo voltar para buscar a mulher e o filho, mas nunca cumpriu a promessa. Devastada pela decepção, a mulher caiu em profunda tristeza e desequilíbrio mental, perdendo o bebê. Ela se isolou na pedra, o local onde vivera os momentos de felicidade, e lá passou a esperar, acenando para cada barco que passava, na esperança de que seu amado retornasse.<br>
+        <br>
+        Em certa ocasião, acreditando ter visto alguém acenando de um barco distante, ela se lançou ao mar, na maré cheia e sob forte correnteza, e acabou morrendo afogada. Reza a tradição que, nas noites de lua cheia, é possível ouvir os gritos da feiticeira. Será?<br>
+      </p> 
+    <!--Rodapé do site-->
+    <footer>
+      <p>&copy; 2024 ETEC - Todos os direitos reservados.</p>
+    </footer>
+
+    <div vw class="enabled"> <!--Libras-->
+      <div vw-access-button class="active"></div>
+      <div vw-plugin-wrapper>
+        <div class="vw-plugin-top-wrapper"></div>
+      </div>
+    </div>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>
+      new window.VLibras.Widget('https://vlibras.gov.br/app');
+    </script><!--Fim de libras-->
+  </div>
+</div>
+
+</body>
+
+</html>

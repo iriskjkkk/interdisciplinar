@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="isabelly iris" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="midia.css">
+  <script src="home.js" defer></script>
+  <link rel="icon" type="img/icon.jpeg" href="img/icon.jpeg">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=menu" />
+  <title>Mídia</title>
+</head>
+
+<body>
+  <div class="foto">
+
+    <!-- aqui eu arrumei a ordem do html, coloquei primeiro o container, depois a nav, depois o texto e o negocio de libras-->
+    <!--área de navegação do site-->
+    <nav class="navegacao">
+
+      <div id="idmenu" class="modal">
+        <div class="conteudo_menu">
+          <h2 style="margin: 0;">Mais sobre nós!</h2>
+          <ol style="text-align: center; padding: 0;">
+            <li class="color liModal"><a href="#contato" class="letramenu" target="_blank">Contato</a></li>
+            <li class="color liModal"><a href="homeboa.html" class="letramenu" target="_blank">Localização</a></li>
+            <li class="color liModal"><a href="etica.html" class="letramenu" target="_blank">Voluntário</a></li>
+          </ol>
+        </div>
+      </div>
+
+      <ul>
+        <div class="modalmenu">
+          <span class="material-symbols-outlined" style="cursor: pointer;" onclick="abrirMenu()">menu</span>
+        </div>
+        <li class="color"><a href="etica.html" target="_blank">Etica</a></li>
+        <li class="color"><a href="home.html" target="_blank">Home</a></li>
+        <div class="dropdown">
+          <div class="hp">Mídia</div> <!--"hp" é "historia da praia"-->
+          <div class="conteudo">
+            <ol>
+            <li class="color"><a href="home.html">História</a></li>
+            <li class="color"><a href="lenda.html" class="color">Lendas</a></li>
+            <li class="color"><a href="ingles.html" class="color">Inglês</a></li>
+            </ol>
+          </div>
+        </div>
+      </ul>
+
+      <!--modal-->
+      <div class="imgperfil">
+        <img src="img/icon.jpeg" alt="Perfil" width="90vw" style="cursor: pointer;" onclick="abrirModal()">
+      </div>
+      <div id="modalLogin" class="modal">
+        <div class="modal-content">
+          <img src="img/img-login.svg" alt="">
+          <!--Depois de abrir o modal-->
+          <form>
+            <label for="usuario">Nome</label>
+            <input type="text" id="usuario">
+
+            <label for="senha">Contato</label> 
+            <input type="text" id="Contato">
+
+            <button type="submit">Enviar</button>
+          </form>
+        </div>
+      </div>
+      <!--Fim do modal-->
+    </nav>
+    <!--Fim da area de navegação-->
+
+    <!--Texto que está na imagem-->
+    <div id="container">
+      <div class="texto">
+        <h1 class="texto1">Encontre as melhores fotos aqui</h1>
+        <h2 class="texto2">As melhores fotos do nosso pequeno paraíso.</h2>
+      </div>
+      
+  
+    </div>
+    </div>
+
+    <!--Fim do texto-->
+
+    <br>
+    <br>
+    <br>
+    
+    <div class="galeria1"> <!-- LEMBRAR DE COLOCAR " IMG/ " -->
+      <div class="image">
+        <img src="img/imagem 1.jpg" alt="Imagem 1">
+      </div>
+      <div class="image">
+        <img src="img/imagem 2 (1).jpg" alt="Imagem 2">
+      </div>
+      <div class="image">
+        <img src="img/imagem3 (1).jpg" alt="Imagem 3">
+      </div>
+    </div>
+
+      <br>
+      <br>
+
+    <div class="galeria2">
+      <div class="image">
+        <img src="img/imagem4 (1).jpg" alt="Imagem 4">
+      </div>
+      <div class="image">
+        <img src="img/imagem5 (1) (1).jpg" alt="Imagem 5">
+      </div>
+      <div class="image">
+        <img src="img/imagem6 (1).jpg" alt="Imagem 6">
+      </div>
+    </div>
+
+    <br>
+    <br>
+
+    <div class="galeria3">
+      <div class="image">
+        <img src="img/imagem7 (1).jpg" alt="Imagem 7">
+      </div>
+      <div class="image">
+        <img src="img/imagem8 (1).jpg" alt="Imagem 8">
+      </div>
+      <div class="image">
+        <img src="img/imagem9 (1) (1).jpg" alt="Imagem 9">
+      </div>
+    </div>
+    
+    <h2 class="texto3"><section id="contato"></section></h2>
+
+    <br>
+
+    <div class="contatos">
+        <p><h1>Entre em contato conosco.</h1> </p>
+
+        <div class="contato1">
+        <p> <img src="img/instagram icon.png"  alt="Imagem 8"> @praiadoitararesv </p>
+        </div>
+        <div class="contato2">
+          <p> <img src="img/email_icon.png" width="80vw" alt="Imagem 8"> SoftWaves24@gmail.com </p>
+        </div>
+
+        <br>
+
+    <div class="sugestao">
+        <main>
+            <h3>Caixa de Sugestões</h1>
+
+            <p>Escreva na caixa de texto abaixo o que podemos fazer para melhorar
+            o espaço da Praia do Itararé. Deixe seu elogio, crítica ou sugestão abaixo e
+            envie pra gente!</p>
+
+            <form id="form-sugestao">
+                <textarea name="sugestao" id="textSugest"></textarea>
+                <button id="btnEnviar" type="submit">Enviar sugestão</button>
+            </form>
+
+            <div id="sugestoesRender">
+                
+            </div>
+        </main>
+    </div>
+
+    </div>
+
+    <!--Rodapé do site-->
+    <footer>
+      <p>&copy; 2024 ETEC - Todos os direitos reservados.</p>
+    </footer>
+
+    <div vw class="enabled"> <!--Libras-->
+      <div vw-access-button class="active"></div>
+      <div vw-plugin-wrapper>
+        <div class="vw-plugin-top-wrapper"></div>
+      </div>
+    </div>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>
+      new window.VLibras.Widget('https://vlibras.gov.br/app');
+    </script><!--Fim de libras-->
+  </div>
+</body>
+
+</html>

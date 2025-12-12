@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="isabelly iris" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="ingles.css">
+  <script src="home.js" defer></script>
+  <link rel="icon" type="img/icon.jpeg" href="img/icon.jpeg">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=menu" />
+   
+  <title>Itararé Beach</title>
+</head>
+
+<body>
+  <div class="foto">
+
+    <!-- aqui eu arrumei a ordem do html, coloquei primeiro o container, depois a nav, depois o texto e o negocio de libras-->
+    <!--área de navegação do site-->
+    <nav class="navegacao">
+      <div id="idmenu" class="modal">
+        <div class="conteudo_menu">
+          <h2 style="margin: 0;">More about us!</h2>
+          <ol style="text-align: center; padding: 0;">
+            <li class="color liModal"><a href="midia.html" class="letramenu" target="_blank">Contact</a></li>
+            <li class="color liModal"><a href="#mapa" class="letramenu" target="_blank">Location</a></li>
+            <li class="color liModal"><a href="etica.html" class="letramenu" target="_blank">Volunteer</a></li>
+          </ol>
+        </div>
+      </div>
+
+      <ul>
+        <div class="modalmenu">
+          <span class="material-symbols-outlined" style="cursor: pointer;" onclick="abrirMenu()">menu</span>
+        </div>
+        <li class="color"><a href="etica.html" target="_blank">Ethics</a></li>
+        <li class="color"><a href="midia.html" target="_blank">Media</a></li>
+        <div class="dropdown">
+          <div class="hp">History of the beach</div> <!--"hp" é "historia da praia"-->
+          <div class="conteudo">
+            <ol>
+            <li class="color"><a href="#historia">History</a></li>
+            <li class="color"><a href="lenda.html" class="color">Myth</a></li>
+            <li class="color"><a href="homeboa.html" class="color">Portugues</a></li>
+            </ol>
+          </div>
+        </div>
+      </ul>
+
+      <!--modal-->
+      <div class="imgperfil">
+        <img src="img/icon.jpeg" alt="Perfil" width="90vw" style="cursor: pointer;" onclick="abrirModal()">
+      </div>
+      <div id="modalLogin" class="modal">
+        <div class="modal-content">
+          <img src="img/img-login.svg" alt="">
+          <!--Depois de abrir o modal-->
+          <form>
+            <label for="usuario">Name</label>
+            <input type="text" id="usuario">
+
+            <label for="senha">Contact</label> 
+            <input type="text" id="Contato">
+
+            <button type="submit">Enter</button>
+          </form>
+        </div>
+      </div>
+      <!--Fim do modal-->
+    </nav>
+    <!--Fim da area de navegação-->
+
+    <!--Texto que está na imagem-->
+    <div id="container">
+      <div class="texto">
+        <h1 class="texto1">Itararé Beach</h1>
+        <h2 class="texto2">Learn a little bit about the beach and it's beautiful history.</h2>
+      </div>
+    </div>
+    <!--Fim do texto-->
+  </div>
+    
+    <h2 class="texto3"><section id="historia">History of Itararé Beach</section></h2>
+    <p class="texto4">The Itararé Beach, placed at São Vicente, São Paulo, is one of the best-known and frequented beaches of Baixada Santista, having
+      a rich history and full of enchants. This stretch of sand and sea holds memories that goes to the XIX century, when the city were only 
+      starting developing. With a considerable extension, it connects with Gonzaguinha in São VIcente and José Menino beach in Santos, forming
+      an wide coastal strip that attract residents and tourists.</p>
+    <div class="segundafoto">
+
+    </div>
+    <div>
+      <p class="texto5">Historically, the region of Itararé gained emphasis on century XIX with the development of the city of São Vicente, the oldest on Brazil, founded
+        on 1532. The urbanization brought infrastructure and improved acess to the beach, changing it to a leisure and social place. At the start
+        of century XX, it was inaugurated the Ponte Pênsil, connecting São Vicente island to the continent, facilitating even more the acess and boosted
+        the growth of the local tourism.</p>    
+        <p class="texto6">Itararé is also known by the cable car, inaugurated on 1957, it goes to the Voturuá Hill, providing panoramic views of
+        the region turning itself into a iconic atrraction. The surrounding area of the beach evolved by the years, with the constructions of hotels, restaurants and areas
+        of leisure that attends a diversified public.</p>
+
+        <p class="texto7">Besides the turistic appeal, the Itararé beach has been the place of cultural and sports events,
+          with surf tournaments, beach volleyball and music festivals. Is also a metting point to the practice of outdoor sports and recreational
+          activities, enjoying the sidewalk and the bike lane well taken care of. The natural landscape, with it´s extended strip and peaceful waters, combined
+          with the planned urbanization, makes Itararé a place that balances the leisure with the natural beauty. For a simple ride, a sunny day
+          or being part of an event, Itararé beach shines as one of the main turistic points of the paulista coast, maintaining the relevancy
+          and charm along the years </p>
+
+          <p class="texto8">Today, Itararé still a vibrant meeting point, where past and present merge in each grain of sand. The ancient 
+            legends and histories are still being told by those who frequents the place, making Itararé a place not only of natural beauty,
+            but of rich cultural heritage and affective. If you have the chance to visit, pay attention to the sea whispers, on the moonlight, is told that 
+            is possible to hear the screams of the old sorceress, one of the most known legends of the beach.</p>
+    
+       <section id="mapa">
+        <iframe class="mapa" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14582.599954987852!2d-46.35868955!3d-23.972814049999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce1cc911131f45%3A0x40dcba33cb0b916d!2sPraia%20do%20Itarar%C3%A9!5e0!3m2!1spt-BR!2sbr!4v1731560294928!5m2!1spt-BR!2sbr" width="1560" height="686" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </section>
+
+    <!--Rodapé do site-->
+   
+    
+    <footer>
+      <p>&copy; 2024 ETEC - All rights reserved.</p>
+    </footer>
+
+    <div vw class="enabled"> <!--Libras-->
+      <div vw-access-button class="active"></div>
+      <div vw-plugin-wrapper>
+        <div class="vw-plugin-top-wrapper"></div>
+      </div>
+    </div>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>
+      new window.VLibras.Widget('https://vlibras.gov.br/app');
+    </script><!--Fim de libras-->
+ </div>
+
+</body>
+
+</html>

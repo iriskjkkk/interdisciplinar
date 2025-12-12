@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <script src="home.js" defer></script>
+    <link rel="icon" type="img/icon.jpeg" href="img/icon.jpeg">
+    <link rel="stylesheet" href="homeboa.css">
+</head>
+<body>
+
+    <!--área de navegação do site-->
+    <nav class="navegacao">
+        <div id="idmenu" class="modal">
+          <div class="conteudo_menu">
+            <h2 style="margin: 0;">Mais sobre nós!</h2>
+            <ol style="text-align: center; padding: 0;">
+              <li class="color liModal"><a href="midia.html" class="letramenu" target="_blank">Contato</a></li>
+              <li class="color liModal"><a href="#mapa" class="letramenu" target="_blank">Localização</a></li>
+              <li class="color liModal"><a href="etica.html" class="letramenu" target="_blank">Voluntário</a></li>
+            </ol>
+          </div>
+        </div>
+  
+       
+        <ul>
+          <div class="modalmenu">
+            <span class="material-symbols-outlined" style="cursor: pointer;" onclick="abrirMenu()">menu</span>
+          </div>
+          <li class="color"><a href="etica.html" target="_blank">Ética</a></li>
+          <li class="color"><a href="midia.html" target="_blank">Mídia</a></li>
+          <div class="dropdown">
+            <div class="hp">Histórias da Praia</div> <!--"hp" é "historia da praia"-->
+            <div class="conteudo">
+              <ol>
+              <li class="color"><a href="#historia">História</a></li>
+              <li class="color"><a href="lenda.html" class="color">Lenda</a></li>
+              <li class="color"><a href="ingles.html" class="color">English</a></li>
+              </ol>
+            </div>
+          </div>
+        </ul>
+  
+        <!--modal-->
+        <div class="imgperfil">
+          <img src="img/icon.jpeg" alt="Perfil" width="90vw" style="cursor: pointer;" onclick="abrirModal()">
+        </div>
+        <div id="modalLogin" class="modal">
+          <div class="modal-content">
+            <img src="img/img-login.svg" alt="">
+            <!--Depois de abrir o modal-->
+            <form>
+              <label for="usuario">Usuário</label>
+              <input type="text" id="usuario">
+  
+              <label for="senha">Senha</label>
+              <input type="password" id="senha">
+  
+              <button type="submit">Entrar</button>
+            </form>
+          </div>
+        </div>
+        <!--Fim do modal-->
+      </nav>
+      <!--Fim da area de navegação-->
+
+    <section>
+        <container id="imgPrincipal">
+            <img src="img/fundo.jpg" id="imgFundo">
+            <div id="textoImg">
+                <h1>A Praia do Itararé</h1>
+                <h4>Venha conhecer um pouco sobre a praia e sua linda história</h4>
+            </div>
+        </container>
+
+        <div class="ttl">
+            <h1>História da Praia do Itararé</h1>
+        </div>
+
+        <container class="imgTexto">
+            <img src="img/calixto.png">
+            <p>
+                A Praia do Itararé, localizada em São Vicente, São Paulo, é uma das mais conhecidas e frequentadas praias da Baixada Santista onde temos uma história rica e cheia de encantos. Este trecho de areia e mar guarda memórias que remontam ao século XIX, quando a cidade ainda estava começando a se desenvolver. Com uma extensão considerável, conecta-se com a Praia do Gonzaguinha em São Vicente e a Praia do José Menino em Santos,formando uma ampla faixa litorânea que atrai moradores e turistas.
+            </p>
+        </container>
+
+        <div class="textos">
+            <p>Historicamente, a região de Itararé ganhou destaque no século XIX com o desenvolvimento da cidade de São Vicente, a mais antiga do Brasil, fundada em 1532. A urbanização trouxe infraestrutura e melhorou o acesso à praia, transformando-a em um ponto de lazer e convivência social. No início do século XX, a inauguração da Ponte Pênsil, que liga a Ilha de São Vicente ao continente, facilitou ainda mais o acesso e impulsionou o crescimento do turismo local.</p>
+            <p>O Itararé também é conhecido por seu teleférico, inaugurado em 1957, que liga a praia ao Morro do Voturuá, proporcionando vistas panorâmicas da região e tornando-se uma atração icônica. A área ao redor da praia evoluiu ao longo dos anos, com a construção de hotéis, restaurantes e áreas de lazer que atendem a um público diversificado.</p>
+            <p>Além do apelo turístico, a Praia do Itararé tem sido palco de eventos culturais e esportivos, como campeonatos de surfe, vôlei de praia e festivais de música. É também um ponto de encontro para a prática de esportes ao ar livre e atividades recreativas, aproveitando seu calçadão e ciclovia bem cuidados. A paisagem natural, com sua extensa faixa de areia e águas tranquilas, combinada com a urbanização planejada, faz de Itararé um local que equilibra o lazer com a beleza natural. Seja para um simples passeio, um dia de sol ou participar de um evento, a Praia do Itararé se destaca como um dos principais pontos turísticos do litoral paulista, mantendo sua relevância e charme ao longo dos anos.</p>
+            <p>Hoje, a Praia do Itararé continua a ser um ponto de encontro vibrante, onde passado e presente se mesclam em cada grão de areia. As lendas e histórias antigas vivem nas conversas de quem frequenta o local, fazendo do Itararé um lugar não só de belezas naturais, mas de rica herança cultural e afetiva. Se tiver a chance de visitar, preste atenção aos sussurros do mar, nas noites de luar, contam que se pode ouvir os gritos da velha feiticeia uma das lendas mais conhecidas da praia…</p>
+        </div>
+    </section>
+
+    <section id="mapa">
+        <iframe class="mapa" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14582.599954987852!2d-46.35868955!3d-23.972814049999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce1cc911131f45%3A0x40dcba33cb0b916d!2sPraia%20do%20Itarar%C3%A9!5e0!3m2!1spt-BR!2sbr!4v1731560294928!5m2!1spt-BR!2sbr" width="100%" height="686" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </section>
+
+    <footer>
+        <h1>© 2024 ETEC - Todos os direitos reservados.</h1>
+    </footer>
+</body>
+</html>
